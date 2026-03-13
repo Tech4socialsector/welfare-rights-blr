@@ -37,7 +37,6 @@
             "fieldname": "fmid",
             "fieldtype": "Link",
             "label": "FMID",
-            "link_filters": "[[\"Family Member\",\"age\",\">=\",4],[\"Family Member\",\"age\",\"<=\",14]]",
             "options": "Family Member"
         },
         {
