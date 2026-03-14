@@ -5,121 +5,140 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "section_break_gaqb"
+  "youth_learning_center_id",
+  "fmid",
+  "hhid",
+  "name1",
+  "gender",
+  "date_of_birth",
+  "age",
+  "address",
+  "contact_number",
+  "column_break_wudo",
+  "education_status",
+  "if_in_school",
+  "mother_tongue",
+  "caste",
+  "religion",
+  "name_of_the_mother",
+  "mothers_occupation",
+  "name_of_the_father",
+  "fathers_occupation"
  ],
  "fields": [
-        {
-            "fieldname": "youth_learning_center_id",
-            "fieldtype": "Link",
-            "label": "Youth Learning Center ID",
-            "options": "YLC Profile"
-        },
-        {
-            "fieldname": "fmid",
-            "fieldtype": "Link",
-            "label": "FMID",
-            "options": "Family Member"
-        },
-        {
-            "fieldname": "hhid",
-            "fieldtype": "Link",
-            "label": "HHId",
-            "options": "Household Profile"
-        },
-        {
-            "fetch_from": "fmid.name_of_the_person",
-            "fieldname": "name1",
-            "fieldtype": "Data",
-            "label": "Name"
-        },
-        {
-            "fetch_from": "fmid.gender",
-            "fieldname": "gender",
-            "fieldtype": "Data",
-            "label": "Gender"
-        },
-        {
-            "fetch_from": "fmid.date_of_birth",
-            "fieldname": "date_of_birth",
-            "fieldtype": "Data",
-            "label": "Date of Birth"
-        },
-        {
-            "fetch_from": "fmid.age",
-            "fieldname": "age",
-            "fieldtype": "Data",
-            "label": "age"
-        },
-        {
-            "fieldname": "address",
-            "fieldtype": "Small Text",
-            "label": "Address"
-        },
-        {
-            "fetch_from": "fmid.contact_number",
-            "fieldname": "contact_number",
-            "fieldtype": "Phone",
-            "label": "Contact Number"
-        },
-        {
-            "fieldname": "column_break_wudo",
-            "fieldtype": "Column Break"
-        },
-        {
-            "fetch_from": "fmid.education_status",
-            "fieldname": "education_status",
-            "fieldtype": "Data",
-            "label": "Education Status"
-        },
-        {
-            "fetch_from": "fmid.if_in_school",
-            "fieldname": "if_in_school",
-            "fieldtype": "Data",
-            "label": "If in School"
-        },
-        {
-            "fetch_from": "fmid.mother_tongue",
-            "fieldname": "mother_tongue",
-            "fieldtype": "Data",
-            "label": "Mother Tongue"
-        },
-        {
-            "fetch_from": "fmid.caste",
-            "fieldname": "caste",
-            "fieldtype": "Data",
-            "label": "Caste"
-        },
-        {
-            "fetch_from": "fmid.religion",
-            "fieldname": "religion",
-            "fieldtype": "Data",
-            "label": "Religion"
-        },
-        {
-            "fieldname": "name_of_the_mother",
-            "fieldtype": "Data",
-            "label": "Name of the Mother"
-        },
-        {
-            "fieldname": "mothers_occupation",
-            "fieldtype": "Data",
-            "label": "Mother's Occupation"
-        },
-        {
-            "fieldname": "name_of_the_father",
-            "fieldtype": "Data",
-            "label": "Name of the Father"
-        },
-        {
-            "fieldname": "fathers_occupation",
-            "fieldtype": "Data",
-            "label": "Father's Occupation"
-        }
-    ],
+  {
+   "fieldname": "youth_learning_center_id",
+   "fieldtype": "Link",
+   "label": "Youth Learning Center ID",
+   "options": "YLC Profile"
+  },
+  {
+   "fieldname": "fmid",
+   "fieldtype": "Link",
+   "label": "FMID",
+   "link_filters": "[[\"Family Member\",\"child_youth\",\"=\",\"Youth\"]]",
+   "options": "Family Member"
+  },
+  {
+   "fieldname": "hhid",
+   "fieldtype": "Link",
+   "label": "HHId",
+   "options": "Household Profile"
+  },
+  {
+   "fetch_from": "fmid.name_of_the_person",
+   "fieldname": "name1",
+   "fieldtype": "Data",
+   "label": "Name"
+  },
+  {
+   "fetch_from": "fmid.gender",
+   "fieldname": "gender",
+   "fieldtype": "Data",
+   "label": "Gender"
+  },
+  {
+   "fetch_from": "fmid.date_of_birth",
+   "fieldname": "date_of_birth",
+   "fieldtype": "Data",
+   "label": "Date of Birth"
+  },
+  {
+   "fetch_from": "fmid.age",
+   "fieldname": "age",
+   "fieldtype": "Data",
+   "label": "age"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Small Text",
+   "label": "Address"
+  },
+  {
+   "fetch_from": "fmid.contact_number",
+   "fieldname": "contact_number",
+   "fieldtype": "Phone",
+   "label": "Contact Number"
+  },
+  {
+   "fieldname": "column_break_wudo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "fmid.education_status",
+   "fieldname": "education_status",
+   "fieldtype": "Data",
+   "label": "Education Status"
+  },
+  {
+   "fetch_from": "fmid.if_in_school",
+   "fieldname": "if_in_school",
+   "fieldtype": "Data",
+   "label": "If in School"
+  },
+  {
+   "fetch_from": "fmid.mother_tongue",
+   "fieldname": "mother_tongue",
+   "fieldtype": "Data",
+   "label": "Mother Tongue"
+  },
+  {
+   "fetch_from": "fmid.caste",
+   "fieldname": "caste",
+   "fieldtype": "Data",
+   "label": "Caste"
+  },
+  {
+   "fetch_from": "fmid.religion",
+   "fieldname": "religion",
+   "fieldtype": "Data",
+   "label": "Religion"
+  },
+  {
+   "fieldname": "name_of_the_mother",
+   "fieldtype": "Data",
+   "label": "Name of the Mother"
+  },
+  {
+   "fieldname": "mothers_occupation",
+   "fieldtype": "Data",
+   "label": "Mother's Occupation"
+  },
+  {
+   "fieldname": "name_of_the_father",
+   "fieldtype": "Data",
+   "label": "Name of the Father"
+  },
+  {
+   "fieldname": "fathers_occupation",
+   "fieldtype": "Data",
+   "label": "Father's Occupation"
+  }
+ ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-03-13 12:17:26.482896",
+ "modified": "2026-03-13 16:03:16.024975",
  "modified_by": "Administrator",
  "module": "janadhikara",
  "name": "YLC Enrollment",
