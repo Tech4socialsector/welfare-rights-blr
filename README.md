@@ -16,7 +16,7 @@ bench install-app janadhikara
 
 This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
 
-```bash
+```bas
 cd apps/janadhikara
 pre-commit install
 ```
@@ -39,3 +39,4 @@ This app can use GitHub Actions for CI. The following workflows are configured:
 ### License
 
 mit
+Project is about child and youth program
